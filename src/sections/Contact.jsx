@@ -83,7 +83,7 @@ const Contact = () => {
 
 
     return (
-        <section id="contact" className="py-32 relative overflow-hidden">
+        <section id="contact" className="py-32 relative overflow-hidden ">
             <div className="absolute top-0 left-0 w-full h-full">
                 <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl"/>
                 <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-highlight/5 rounded-full blur-3xl"/>
@@ -101,7 +101,7 @@ const Contact = () => {
                 </div>
 
                 <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
-                    <div className="glass p-8 rounded-3xl border border-primary/30 animate-fade-in animation-delay-300">
+                    <div className="glass p-8 rounded-3xl border w-xs md:w-full border-primary/30 animate-fade-in animation-delay-300">
                         <form className="space-y-6" onSubmit={handleSubmit}>
                             <div>
                                 <label htmlFor="name" className="block text-sm font-medium mb-2" type="text">Name: </label>
@@ -115,7 +115,7 @@ const Contact = () => {
                                 <label htmlFor="message" className="block text-sm font-medium mb-2" type="text">Message: </label>
                                 <textarea type="text" id="message" className="w-full px-4 py-3 bg-surface rounded-xl border border-border focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all resize-none" required placeholder="Your message..." rows={5} value={formData.message} onChange={(e) => setFormData({...formData, message:e.target.value})}/>
                             </div>
-                            <Button className="w-full"  type="submit" size="lg" disabled={isLoading}>
+                            <Button className="w-full"  type="submit" size="sm" disabled={isLoading}>
                                 {isLoading ? (<>Sending....</>) : <> Send message
                                 <Send className="w-5 h-5"/> </>}
                             </Button>
@@ -140,7 +140,7 @@ const Contact = () => {
 
 
                     <div className="space-y-6 animate-fade-in animation-delay-400">
-                        <div className="glass rounded-3xl p-8">
+                        <div className="glass rounded-3xl p-8 w-xs md:w-full">
                             <h3 className="text-xl font-semibold mb-6">
                                 Contact Information
                             </h3>
@@ -152,7 +152,7 @@ const Contact = () => {
                                         </div>
                                         <div>
                                             <div className="text-sm text-muted-foreground">{item.label}</div>
-                                            <div className="font-medium">{item.value}</div>
+                                            <div className="font-medium text-[0.7rem]">{item.value}</div>
                                         </div>
                                     </a>
                                 ))}

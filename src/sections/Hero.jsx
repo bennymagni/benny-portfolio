@@ -29,12 +29,12 @@ const Hero = () => {
                 <div className="grid lg:grid-cols-2 gap-12 items-center">
                     <div className="space-y-8">
                         <div className="animate-fade-in ">
-                            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-primary">
+                            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-[0.6rem] text-primary">
                                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse"/>Software Engineer . MERN Stack Developer . Technical Trainer
                             </span>
                         </div>
                         <div className="space-y-4 ">
-                            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in whitespace-nowrap animation-delay-100">Building <span className="text-primary glow-text whitespace-nowrap ">Scalable</span>
+                            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in whitespace-nowrap animation-delay-100">Building <span className="text-primary glow-text whitespace-nowrap ">Scalable</span>
                             <br />
                             Web Apps 
                             <br />

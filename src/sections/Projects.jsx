@@ -4,43 +4,71 @@ import { FaGithub } from "react-icons/fa"
 import AnimatedBorderButton from "../components/AnimatedBorderButton"
 
 const projects = [
-    {
-        title: "University Website",
-        description: "Technology-focused tertiary institution web application is a high-performance student acquisition and information portal. Architected with an intuitive, responsive user interface and fluid transitions, the platform is engineered to optimize the consumer journey from prospective discovery to enrollment. Utilizing a lightweight, frontend-optimized stack, it establishes immediate institutional authority through an interactive academic catalog and a real-time admissions dashboard, minimizing user friction across mobile and desktop devices.",
-        image: "/projects/website1.png",
-        tags: ['ReactJs', 'NodeJs', 'ExpressJs', 'MongoDB'],
-        link: 'https://pnit.netlify.app',
-        github: {frontend: 'https://github.com/bennymagni/PNIT-Frontend', backend: 'https://github.com/bennymagni/PNIT-backend'}
+  {
+    title: "University Website",
+    description:
+      "Technology-focused tertiary institution web application is a high-performance student acquisition and information portal. Architected with an intuitive, responsive user interface and fluid transitions, the platform is engineered to optimize the consumer journey from prospective discovery to enrollment. Utilizing a lightweight, frontend-optimized stack, it establishes immediate institutional authority through an interactive academic catalog and a real-time admissions dashboard, minimizing user friction across mobile and desktop devices.",
+    image: "/projects/website1.png",
+    tags: ["ReactJs", "NodeJs", "ExpressJs", "MongoDB"],
+    link: "https://pnit.netlify.app",
+    github: {
+      frontend: "https://github.com/bennymagni/PNIT-Frontend",
+      backend: "https://github.com/bennymagni/PNIT-backend",
     },
-    
-    {
-        title: "C2B Automotive Acquisition Engine",
-        description: "An automated tool that filters consumer vehicles before they undergo a physical appraisal. Sellers input specific vehicle data, which the system checks against corporate buying criteria in real time. If a vehicle qualifies, it automatically receives a conditional purchase offer and a secure verification code to schedule an on-site inspection. If it fails to meet the criteria, the system automatically rejects the submission to save the company time and resources.",
-        image: "/projects/website3.png",
-        tags: ['ReactJs', 'NodeJs', 'ExpressJs', 'MongoDB'],
-        link: 'https://benny-car-sale-app.netlify.app/',
-        github: {frontend: 'https://github.com/bennymagni/CarSaleApp', backend: 'https://github.com/bennymagni/car-sale-app-backend'}
+  },
+
+  {
+    title: "C2B Automotive Acquisition Engine",
+    description:
+      "An automated tool that filters consumer vehicles before they undergo a physical appraisal. Sellers input specific vehicle data, which the system checks against corporate buying criteria in real time. If a vehicle qualifies, it automatically receives a conditional purchase offer and a secure verification code to schedule an on-site inspection. If it fails to meet the criteria, the system automatically rejects the submission to save the company time and resources.",
+    image: "/projects/website3.png",
+    tags: ["ReactJs", "NodeJs", "ExpressJs", "MongoDB"],
+    link: "https://benny-car-sale-app.netlify.app/",
+    github: {
+      frontend: "https://github.com/bennymagni/CarSaleApp",
+      backend: "https://github.com/bennymagni/car-sale-app-backend",
     },
+  },
 
-    {
-        title: "Restaurant Landing page",
-        description: "A dedicated digital storefront and landing page for a restaurant or food service brand. It is designed as an online menu, customer acquisition funnel, and brand presentation layer. Rather than using traditional, heavy server-rendered platforms, it is built as a decoupled frontend application, a single page application(SPA),  ensuring instantaneous page loads, reloads and global responsiveness. ",
-        image: "/projects/website2.png",
-        tags: ['CSS', 'Javascript', 'ReactJs'],
-        link: 'https://justjennys.netlify.app/',
-        github: {frontend: 'https://github.com/bennymagni/Restaurant', backend: ''}
+  {
+    title: "Highend Restaurant Website",
+    description:
+      "a multi-page web app engineered for an elite culinary brand, acting as an elegant showcase of its gastronomic identity. The platform opens with a compelling, narrative-driven interface detailing the brand's uncompromising standards of culinary excellence and the profound sensory reasons to visit the physical venue. Beneath this conceptual framework lies a meticulous digital blueprint: immersive, high-definition visual galleries that establish immediate aesthetic authority, an expansive and fluidly navigated online menu catalog, and dedicated editorial profiles highlighting the global pedigree of its culinary masters. The entire digital journey culminates in a seamless, high-touch communication interface designed to facilitate effortless client acquisition and engagement.'",
+    image: "/projects/website5.png",
+    tags: ["HTML", "CSS", "JavaScript", "PHP"],
+    link: "https://benny-cuisine.netlify.app/",
+    github: {
+      frontend: "https://github.com/bennymagni/Benny-Cuisine-Restaurant",
+      backend: "",
     },
+  },
 
-    {
-        title: "Hotel Website",
-        description: "The Bear Hotel landing page is a fast, responsive, single-page website built with modern frontend technologies like HTML5, CSS3, and JavaScript. Designed as a high-converting sales funnel, it showcases a premium hero interface and an interactive room catalog with smooth visual transitions. Because the code is lightweight and optimized for performance, it ensures fast loading speeds and smooth mobile browsing to minimize user friction.",
-        image: "/projects/website4.png",
-        tags: ['HTML', 'CSS', 'Javascript'],
-        link: 'https://thebearhotel.netlify.app/',
-        github: {frontend: 'https://github.com/bennymagni/The-Bear-Hotel', backend: ''}
-    }
+  {
+    title: "Hotel Website",
+    description:
+      "The Bear Hotel landing page is a fast, responsive, single-page website built with modern frontend technologies like HTML5, CSS3, and JavaScript. Designed as a high-converting sales funnel, it showcases a premium hero interface and an interactive room catalog with smooth visual transitions. Because the code is lightweight and optimized for performance, it ensures fast loading speeds and smooth mobile browsing to minimize user friction.",
+    image: "/projects/website4.png",
+    tags: ["HTML", "CSS", "Javascript"],
+    link: "https://thebearhotel.netlify.app/",
+    github: {
+      frontend: "https://github.com/bennymagni/The-Bear-Hotel",
+      backend: "",
+    },
+  },
 
-]
+  {
+    title: "Restaurant Landing page",
+    description:
+      "A dedicated digital storefront and landing page for a restaurant or food service brand. It is designed as an online menu, customer acquisition funnel, and brand presentation layer. Rather than using traditional, heavy server-rendered platforms, it is built as a decoupled frontend application, a single page application(SPA),  ensuring instantaneous page loads, reloads and global responsiveness. ",
+    image: "/projects/website2.png",
+    tags: ["CSS", "Javascript", "ReactJs"],
+    link: "https://justjennys.netlify.app/",
+    github: {
+      frontend: "https://github.com/bennymagni/Restaurant",
+      backend: "",
+    },
+  },
+];
 
 const Projects = () => {
     return (

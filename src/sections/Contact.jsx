@@ -4,29 +4,15 @@ import { useState } from "react";
 import emailjs from '@emailjs/browser'
 
 
-const contactInfo  = [
-    
-    {
-        icon: Mail,
-        label: "Email",
-        value: "ebenezerbenson95@yahoo.com",
-        href: "mailto:ebenezerbenson95@yahoo.com"
-    },
-    
-    {
-        icon: Phone,
-        label: "Phone",
-        value: "+233 24 085 4157",
-        href: "tel:+233240854157"
-    },
+const contactInfo = [
+  {
+    icon: Mail,
+    label: "Email",
+    value: "ebenezerbenson95@yahoo.com",
+    href: "mailto:ebenezerbenson95@yahoo.com",
+  },
 
-    {
-        icon: MapPin,
-        label: "Location",
-        value: "Accra, Ghana",
-        href: "#"
-    },
-
+  
 ];
 
 const Contact = () => {

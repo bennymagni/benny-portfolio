@@ -1,45 +1,31 @@
 const experiences = [
-    {
-        period: "2026 - Present",
-        role: "IT Officer",
-        company: "Prestige Institute Of technology",
-        description: "overseeing the company's digital infrastructure by managing networks, hardware lifecycle, cybersecurity protocols, and internal helpdesk support to ensure maximum operational uptime. in-house engineer building, designing and maintaining custom software solutions and API integrations tailored to automate business workflows.",
-        technologies: ["React", "ExpressJs", "MondoDB", "NodeJs"],
-        current:true
-    },
-    
-    {
-        period: "2025 - 2026",
-        role: "Chief Technical Officer",
-        company: "Wolf Technologies",
-        description: "defined the long-term technical vision and architectural roadmap for the proprietary learning platforms, virtual code editors, and automated grading systems. collaborated closely with curriculum leads to ensure internal software tools seamlessly support modern programming language stacks.",
-        technologies: ["React", "ExpressJs", "MondoDB", "NodeJs"],
-        current:false
-    },
+  {
+    period: "2026 - Present",
+    role: "IT Officer",
+    company: "El-Shaddai Ultra Modern Schools",
+    description:
+      "overseeing the company's digital infrastructure by managing networks, hardware lifecycle, cybersecurity protocols, and internal helpdesk support to ensure maximum operational uptime. in-house engineer building, designing and maintaining custom software solutions and API integrations tailored to automate business workflows.",
+    technologies: ["React", "ExpressJs", "MondoDB", "NodeJs"],
+    current: true,
+  },
 
-    
-    {
-        period: "2024 - 2025",
-        role: "Programming Instructor",
-        company: "Open Labs",
-        description: "designed and delivered hands-on instructional lessons, live coding demonstrations, and practical workshops across various modern programming languages and frameworks to build students' industry-ready tech skills. provided continuous learning support by debugging student code, conducting rigorous code reviews, and providing constructive feedback on  projects",
-        technologies: ["React", "ExpressJs", "MondoDB", "NodeJs", "mySQL", "Python"],
-        current:false
-    },
-
-    
-    {
-        period: "2022 - 2024",
-        role: "Media & IT Officer",
-        company: "C.R.M Ghana Ltd",
-        description: "oversaw the complete lifecycle of the organization's technical ecosystem by managing all computer hardware infrastructure, software deployments, and system maintenance. served as the core technical lead for all events, configuring and operating specialized presentation software to display seamless multimedia content.",
-        technologies: ["EasyWorship", "EasySlide", "Microsoft Powerpoint", "LP"],
-        current:false
-    }
-
-    
-
-]
+  {
+    period: "2023 - 2026",
+    role: "Computer Science Teacher",
+    company: "El-Shaddai Ultra Modern Schools",
+    description:
+      "designed and delivered hands-on instructional lessons, live coding demonstrations, and practical workshops across various modern programming languages and frameworks to build students' industry-ready tech skills. provided continuous learning support by debugging student code, conducting rigorous code reviews, and providing constructive feedback on  projects",
+    technologies: [
+      "React",
+      "ExpressJs",
+      "MondoDB",
+      "NodeJs",
+      "mySQL",
+      "Python",
+    ],
+    current: false,
+  },
+];
 
 
 const Experience = () => {
